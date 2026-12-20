@@ -227,3 +227,21 @@ CloudOps was developed as a practical MERN-stack application to demonstrate full
 ---
 
 **CloudOps – Centralized Incident Management for Modern Teams.**
+
+## Application Screenshots
+
+### Dashboard
+<img width="960" height="540" alt="dashboard" src="https://github.com/user-attachments/assets/e40a0bf3-b150-4a12-8943-c7d0f8f4140d" />
+
+### Incident Management
+<img width="960" height="540" alt="incident" src="https://github.com/user-attachments/assets/30959324-6e31-4502-b15f-ad5a67ed4184" />
+
+### Create Incident
+<img width="960" height="540" alt="create-incidents" src="https://github.com/user-attachments/assets/f7e85bc5-c8db-47c7-b7be-612c7bff2714" />
+
+### Admin Dashboard
+<img width="960" height="540" alt="admin-dashboard" src="https://github.com/user-attachments/assets/41b5ea24-b14b-402f-ba6c-cbc4bd8c3d4e" />
+
+### User Management
+<img width="960" height="540" alt="user-management" src="https://github.com/user-attachments/assets/4a0f1255-eec9-44f1-bd33-a9b011be016a" />
+
