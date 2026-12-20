@@ -4,6 +4,10 @@ CloudOps is a MERN-stack web application designed to help teams manage IT incide
 
 The platform provides role-based access for administrators, engineers, and reporters, along with incident tracking, filtering, comments, and activity history.
 
+## Architecture
+<img width="4524" height="9404" alt="anurag-deshmukh13-cloudops-diagram" src="https://github.com/user-attachments/assets/e220f4a5-0711-4e5a-a807-06cb84661eb9" />
+
+
 ## Features
 
 ### Authentication & Authorization
