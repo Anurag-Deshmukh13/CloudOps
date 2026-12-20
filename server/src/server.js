@@ -1,4 +1,5 @@
 import dns from "node:dns";
+import validateEnvironment from "./config/env.js";
 
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
@@ -10,6 +11,8 @@ const PORT = process.env.PORT || 5000;
 
 const startServer = async () => {
   try {
+    validateEnvironment();
+
     await connectDB();
 
     app.listen(PORT, () => {

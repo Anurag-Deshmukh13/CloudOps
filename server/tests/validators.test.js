@@ -84,3 +84,58 @@ test("Incident update should reject an empty update", () => {
 
   assert.equal(result.success, false);
 });
+
+test("Login should reject passwords longer than 128 characters", () => {
+  const result = loginSchema.safeParse({
+    email: "anurag@example.com",
+    password: "a".repeat(129),
+  });
+
+  assert.equal(result.success, false);
+});
+
+test("Login accepts a password of exactly 72 UTF-8 bytes", () => {
+  const result = loginSchema.safeParse({
+    email: "test@example.com",
+    password: "a".repeat(72),
+  });
+
+  assert.equal(result.success, true);
+});
+
+test("Login rejects passwords exceeding 72 UTF-8 bytes", () => {
+  const result = loginSchema.safeParse({
+    email: "test@example.com",
+    password: "a".repeat(73),
+  });
+
+  assert.equal(result.success, false);
+});
+
+test("Login rejects whitespace-only passwords", () => {
+  const result = loginSchema.safeParse({
+    email: "test@example.com",
+    password: "   ",
+  });
+
+  assert.equal(result.success, false);
+});
+
+test("Registration rejects whitespace-only passwords", () => {
+  const result = registerSchema.safeParse({
+    name: "Test User",
+    email: "test@example.com",
+    password: "        ",
+  });
+
+  assert.equal(result.success, false);
+});
+
+test("Login rejects multibyte passwords exceeding 72 UTF-8 bytes", () => {
+  const result = loginSchema.safeParse({
+    email: "test@example.com",
+    password: "é".repeat(37),
+  });
+
+  assert.equal(result.success, false);
+});

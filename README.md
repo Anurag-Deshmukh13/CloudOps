@@ -190,6 +190,28 @@ npm run build
 - Role-based middleware restricts access to authorized operations.
 - Input validation is used for supported API operations.
 
+## AI-Assisted Development Experience (Code0)
+
+Code0 was used as a development assistant to understand the repository, review backend security, and identify validation and testing improvements. All suggested changes were reviewed and independently tested.
+
+### Activity 1: Repository Architecture Analysis
+- **Code0 contribution:** Analyzed the React frontend, Express backend, MongoDB models, API routes, authentication flow, and error handling.
+- **Independent verification:** Inspected `api.js`, `authMiddleware.js`, `Incident.js`, and `Activity.js`.
+- **Outcome:** Developed a clear understanding of the application architecture and frontend-backend communication.
+
+### Activity 2: Backend Security Audit
+- **Code0 contribution:** Reviewed authentication, JWT handling, password validation, role-based access control, rate limiting, and environment configuration.
+- **Independent verification:** Inspected the relevant middleware, services, validators, and database models.
+- **Outcome:** Identified security and configuration improvements, including missing startup environment validation and password input limitations.
+
+### Activity 3: Validation and Test Coverage Improvements
+- **Code0 contribution:** Reviewed updated validation logic and identified additional edge cases involving password byte length, whitespace-only passwords, and environment configuration.
+- **Implementation:** Added environment-variable validation, password validation improvements, and regression tests.
+- **Independent verification:** Ran the backend test suite.
+- **Outcome:** All 55 backend tests passed successfully.
+
+Code0 supported code understanding and review. Implementation decisions, code changes, and test results were independently checked.
+
 ## Future Improvements
 
 - Real-time incident notifications.
